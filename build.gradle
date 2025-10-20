@@ -294,8 +294,8 @@ configurations.all {
 dependencies {
 
     //tmp for security bumps
-	implementation 'ch.qos.logback:logback-core:1.5.15'
-    implementation 'ch.qos.logback:logback-classic:1.5.15'
+	implementation 'ch.qos.logback:logback-core:1.5.20'
+    implementation 'ch.qos.logback:logback-classic:1.5.20'
 
 
     // Exclude vulnerable BouncyCastle version used in tableau
